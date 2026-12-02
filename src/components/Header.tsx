@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { GithubMark, NoriMark } from "./Icons";
-export const DISCORD = "https://discord.gg/m8qnWv9XX";
+export const DISCORD = "https://discord.gg/B6jjKcpHF";
 const navigation = [
   ["Workflows", "#work"],
   ["One Nori", "#team"],

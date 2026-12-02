@@ -14,7 +14,7 @@ Nori 公共仓库 README 当前说明许可证尚未选择。因此用 `super ag
 
 定位与使命 → 持续执行价值 → 五个职责 → Work → Finance → Community / software → Outreach → Rein → Continuity → Public code / participation。核心场景直接展开，不依赖 Tab 或折叠。
 
-Header 保留品牌、章节锚点和 GitHub 图标，不放 Discord CTA；锚点平滑滚动并尊重减少动态。Hero 保留全页唯一的 `Meet Nori on Discord` 入口（https://discord.gg/m8qnWv9XX），与 `See Nori at work` 使用相同宽度、56px 最小高度、8px 圆角和至少14px字号。社区归属移到按钮下方，以14px文字说明 Rein Protocol Foundation community。Rein 章节链接其官网；结尾使用同尺寸的 Explore GitHub 与 Contact us（nori-contact@rein-protocol.org）。Footer 不重复 Discord 入口，社交账号继续隐藏。
+Header 保留品牌、章节锚点和 GitHub 图标，不放 Discord CTA；锚点平滑滚动并尊重减少动态。Hero 保留全页唯一的 `Meet Nori on Discord` 入口（https://discord.gg/B6jjKcpHF），与 `See Nori at work` 使用相同宽度、56px 最小高度、8px 圆角和至少14px字号。社区归属移到按钮下方，以14px文字说明 Rein Protocol Foundation community。Rein 章节链接其官网；结尾使用同尺寸的 Explore GitHub 与 Contact us（nori-contact@rein-protocol.org）。Footer 不重复 Discord 入口，社交账号继续隐藏。
 
 ## Hero 与价值
 

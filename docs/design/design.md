@@ -12,7 +12,7 @@ Nori 是一个 super agent，以多个数字分身或下属 subagents 承担职�
 
 Hero 标题保留 `Your mission. Nori’s work.`，字距使用 -0.045em、行高 1.06；`Nori` 与所有格 `’s` 分别控制字距，并为撇号保留 0.025em 左间距，避免大字号下 i、撇号与 s 粘连。所有格与品牌名保持同字号、同基线，不做上标或缩小。
 
-Header 保留 Nori 标识、章节平滑锚点和 GitHub 图标，不放 Discord CTA。页面顶部保留浮动胶囊；滚动达到 64px 后收为 桌面 56px／手机 54px 高、top: 0 的通栏导航，去掉气泡圆角和外侧留白。回到顶部恢复；手机菜单、键盘焦点与减少动态继续有效。Hero 保留全页唯一的 `Meet Nori on Discord` 入口（https://discord.gg/m8qnWv9XX），与 `See Nori at work` 使用相同宽度、56px 最小高度、8px 圆角和至少14px字号。社区归属移到按钮下方，以14px文字说明 Rein Protocol Foundation community。Rein 章节链接其官网；结尾使用同尺寸的 Explore GitHub 与 Contact us（nori-contact@rein-protocol.org）。Footer 不重复 Discord 入口，社交账号继续隐藏。
+Header 保留 Nori 标识、章节平滑锚点和 GitHub 图标，不放 Discord CTA。页面顶部保留浮动胶囊；滚动达到 64px 后收为 桌面 56px／手机 54px 高、top: 0 的通栏导航，去掉气泡圆角和外侧留白。回到顶部恢复；手机菜单、键盘焦点与减少动态继续有效。Hero 保留全页唯一的 `Meet Nori on Discord` 入口（https://discord.gg/B6jjKcpHF），与 `See Nori at work` 使用相同宽度、56px 最小高度、8px 圆角和至少14px字号。社区归属移到按钮下方，以14px文字说明 Rein Protocol Foundation community。Rein 章节链接其官网；结尾使用同尺寸的 Explore GitHub 与 Contact us（nori-contact@rein-protocol.org）。Footer 不重复 Discord 入口，社交账号继续隐藏。
 
 Hero 为全幅元胞场景，文字与按钮使用 HTML 叠加；不采用左右插画卡。镜头自动持续拉远，小 Nori 逐渐显现为更大 Nori 的元胞，再进入下一层相同构图。每层使用 32×32 身份网格，20 秒完成 32 倍缩远，以递归固定点衔接下一层；不跳回首帧、不倒放、不等待用户滚动。页面正常滚动，Hero 不再占据额外的滚动拼装距离。手机将画面放在正文上方。
 
