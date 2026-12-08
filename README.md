@@ -6,7 +6,7 @@ Standalone public website for Nori-Agent, by Rein Protocol Foundation.
 
 ## Run locally
 
-Requires Node.js 22.12+ (verified with 22.19) and npm.
+Requires Node.js 26 (verified with 26.13) and npm.
 
 ```sh
 npm ci
@@ -80,7 +80,7 @@ and badge suites. Screenshots and reports are retained for seven days. Run the s
 browser suites locally with `npm run build && npm run test:browser`; the runner starts
 and closes its own production preview. Install Chromium first with `npx playwright install chromium`.
 
-The Vercel project is `agi-studio/nori-website`, with Node 22, the Vite preset,
+The Vercel project is `agi-studio/nori-website`, with Node 26, the Vite preset,
 `npm ci`, `npm test && npm run build`, and output directory `dist`. No deployment token
 is stored in the repository. GitHub integration setup and domain migration status are
 tracked in [setup and handoff](docs/setup-and-handoff.md).
