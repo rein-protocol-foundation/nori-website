@@ -59,10 +59,10 @@ runs the existing unit tests, typecheck/build, and four Chromium browser suites 
 pull requests, and manual dispatch. Actions are pinned to release commit hashes, use only
 read access, cancel superseded runs, and retain browser evidence for seven days.
 `npm run test:browser` owns an isolated production preview server and closes it after checks.
-Node 22 is declared in `.nvmrc` and package engines.
+Node 26 is declared in `.nvmrc` and package engines.
 
 Created and locally linked [agi-studio/nori-website](https://vercel.com/agi-studio/nori-website),
-alongside the foundation website. The project uses Node 22, Vite, `npm ci`,
+alongside the foundation website. The project uses Node 26, Vite, `npm ci`,
 `npm test && npm run build`, and `dist`. `vercel.json` keeps build settings in source control;
 `.vercelignore` excludes design archives, local evidence, and environment files from uploads.
 The generated `.vercel/` link and `.env.local` remain ignored and must never be committed.
